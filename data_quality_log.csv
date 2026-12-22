@@ -1,0 +1,8 @@
+issue,fix,rows_affected,rows_before,rows_after
+Exact duplicate rows,Kept one copy,1133,340249,339116
+City spelled in different ways,Mapped to 4 city names,102281,339116,339116
+UTC and IST mixed,Converted UTC to IST,102044,339116,339116
+Same order_id stored twice,Kept one row (app copy first),2569,339116,336547
+Test orders,Removed,900,336547,335647
+Refunds as separate negative rows,Added refund_amount to the original order,10005,335647,325642
+Cancelled orders carry GMV,Kept; count money only for DELIVERED,8661,325642,325642
