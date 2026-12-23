@@ -1,0 +1,5 @@
+segment,orders,gmv,discount,goods_margin,delivery_fee,net_revenue,refund_cost,packaging,rider,store,contribution,total_contribution,margin_pct_of_gmv
+Day - all,287638,576.0,11.8,124.1,15.0,139.1,10.4,7.0,34.8,0.0,86.9,24998862.0,15.1
+Night - all,29343,475.1,10.8,102.1,11.6,113.7,12.9,7.0,58.0,70.2,-34.4,-1010512.0,-7.2
+Night - control,13589,474.5,11.0,102.0,25.0,127.0,13.0,7.0,58.0,70.3,-21.3,-289354.0,-4.5
+Night - free_delivery,15754,475.5,10.7,102.3,0.0,102.3,12.9,7.0,58.0,70.2,-45.8,-721158.0,-9.6
