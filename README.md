@@ -2,8 +2,8 @@
 
 Data analyst build challenge. Question: does midnight-to-4-AM delivery make or lose money, and did free night delivery help?
 
-**Live dashboard:** ADD-YOUR-DASHBOARD-LINK-HERE
-**Report with CFO memo:** ADD-YOUR-REPORT-LINK-HERE
+**Live dashboard:** https://zippto-night-owl-qvydzwtv9fytpyj6xgajjo.streamlit.app/
+**Report with CFO memo:** https://github.com/prathmeshbhosale4567/zippto-night-owl/blob/main/report.pdf
 
 ## Findings
 - A night order loses about ₹34 after refunds (₹22 before refunds); a day order earns about ₹87 (₹97). Over the 8 weeks since launch, night lost about ₹10.1 lakh.
